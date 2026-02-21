@@ -1,0 +1,26 @@
+{
+  "agent_name": "Market Intelligence Agent",
+  "agent_id": "6999a53f3932d6fc00e7da78",
+  "description": "Searches external competitor data including pricing, positioning, feature comparisons, market share, keyword gaps, and backlink profiles",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis_type": "string",
+    "findings": "string",
+    "competitor_data": "string",
+    "keyword_gaps": "string",
+    "recommendations": "string",
+    "data_sources": "string",
+    "confidence_score": "string"
+  },
+  "example_response": {
+    "analysis_type": "sample string",
+    "findings": "sample string",
+    "competitor_data": "sample string",
+    "keyword_gaps": "sample string",
+    "recommendations": "sample string",
+    "data_sources": "sample string",
+    "confidence_score": "sample string"
+  }
+}

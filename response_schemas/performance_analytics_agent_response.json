@@ -1,0 +1,26 @@
+{
+  "agent_name": "Performance Analytics Agent",
+  "agent_id": "6999a5688063d822f6fa9a00",
+  "description": "Pulls real-time and historical metrics from GA4, Google Ads, and Google Search Console",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "channel": "string",
+    "traffic_metrics": "string",
+    "conversion_metrics": "string",
+    "campaign_performance": "string",
+    "search_visibility": "string",
+    "anomalies": "string",
+    "optimization_opportunities": "string"
+  },
+  "example_response": {
+    "channel": "sample string",
+    "traffic_metrics": "sample string",
+    "conversion_metrics": "sample string",
+    "campaign_performance": "sample string",
+    "search_visibility": "sample string",
+    "anomalies": "sample string",
+    "optimization_opportunities": "sample string"
+  }
+}

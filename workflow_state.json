@@ -1,0 +1,120 @@
+{
+  "agents": {
+    "market_intelligence": {
+      "id": "6999a53f3932d6fc00e7da78",
+      "name": "Market Intelligence Agent",
+      "type": "sub-agent"
+    },
+    "crm_data_warehouse": {
+      "id": "6999a5687516db2737c61f41",
+      "name": "CRM & Data Warehouse Agent",
+      "type": "sub-agent"
+    },
+    "performance_analytics": {
+      "id": "6999a5688063d822f6fa9a00",
+      "name": "Performance Analytics Agent",
+      "type": "sub-agent"
+    },
+    "sentiment_analysis": {
+      "id": "6999a5687516db2737c61f43",
+      "name": "Sentiment Analysis Agent",
+      "type": "sub-agent"
+    },
+    "google_ads_optimizer": {
+      "id": "6999a59f2654671e44099521",
+      "name": "Google Ads Optimizer Agent",
+      "type": "sub-agent"
+    },
+    "seo_content": {
+      "id": "6999a59f011352491edebab1",
+      "name": "SEO & Content Agent",
+      "type": "sub-agent"
+    },
+    "social_media": {
+      "id": "6999a5a088f9f4bb6b8e2225",
+      "name": "Social Media Agent",
+      "type": "sub-agent"
+    },
+    "email_campaign": {
+      "id": "6999a5a05cfd67e7e7f804de",
+      "name": "Email Campaign Agent",
+      "type": "sub-agent"
+    },
+    "cro_landing_page": {
+      "id": "6999a5a088f9f4bb6b8e2227",
+      "name": "CRO & Landing Page Agent",
+      "type": "sub-agent"
+    },
+    "budget_allocation": {
+      "id": "6999a5a0e13e4eb29dbddb90",
+      "name": "Budget Allocation Agent",
+      "type": "sub-agent"
+    },
+    "studio_coordinator": {
+      "id": "6999a5c28063d822f6fa9a1e",
+      "name": "Studio Insights Coordinator",
+      "type": "manager",
+      "managed_agents": [
+        "6999a53f3932d6fc00e7da78",
+        "6999a5687516db2737c61f41",
+        "6999a5688063d822f6fa9a00",
+        "6999a5687516db2737c61f43"
+      ]
+    },
+    "channel_coordinator": {
+      "id": "6999a5c388f9f4bb6b8e223e",
+      "name": "Channel Optimization Coordinator",
+      "type": "manager",
+      "managed_agents": [
+        "6999a59f2654671e44099521",
+        "6999a59f011352491edebab1",
+        "6999a5a088f9f4bb6b8e2225",
+        "6999a5a05cfd67e7e7f804de",
+        "6999a5a088f9f4bb6b8e2227",
+        "6999a5a0e13e4eb29dbddb90"
+      ]
+    },
+    "change_execution": {
+      "id": "6999a5e888f9f4bb6b8e225d",
+      "name": "Change Execution Agent",
+      "type": "independent"
+    },
+    "predictive_forecasting": {
+      "id": "6999a5e888f9f4bb6b8e225f",
+      "name": "Predictive Forecasting Agent",
+      "type": "independent"
+    },
+    "reporting": {
+      "id": "6999a5e97516db2737c61fa8",
+      "name": "Reporting Agent",
+      "type": "independent",
+      "file_output": true
+    }
+  },
+  "schedules": {
+    "channel_optimization": {
+      "schedule_id": "6999a5f6399dfadeac37ed34",
+      "agent_id": "6999a5c388f9f4bb6b8e223e",
+      "cron": "0 */6 * * *",
+      "timezone": "UTC",
+      "description": "Every 6 hours",
+      "next_run": "2026-02-21T18:00:00Z"
+    },
+    "predictive_forecasting": {
+      "schedule_id": "6999a5f7399dfadeac37ed35",
+      "agent_id": "6999a5e888f9f4bb6b8e225f",
+      "cron": "0 6 * * *",
+      "timezone": "UTC",
+      "description": "Daily at 6:00 AM UTC",
+      "next_run": "2026-02-22T06:00:00Z"
+    },
+    "reporting": {
+      "schedule_id": "6999a5f7399dfadeac37ed36",
+      "agent_id": "6999a5e97516db2737c61fa8",
+      "cron": "0 8 * * 1",
+      "timezone": "UTC",
+      "description": "Weekly Monday at 8:00 AM UTC",
+      "next_run": "2026-02-23T08:00:00Z"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "agent_name": "CRO & Landing Page Agent",
+  "agent_id": "6999a5a088f9f4bb6b8e2227",
+  "description": "Analyzes conversion funnels, identifies drop-off points, recommends landing page changes",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "channel": "string",
+    "funnel_analysis": "string",
+    "landing_page_recommendations": "string",
+    "ab_test_ideas": "string",
+    "form_optimization": "string",
+    "recommendations": "string",
+    "expected_lift": "string"
+  },
+  "example_response": {
+    "channel": "sample string",
+    "funnel_analysis": "sample string",
+    "landing_page_recommendations": "sample string",
+    "ab_test_ideas": "sample string",
+    "form_optimization": "sample string",
+    "recommendations": "sample string",
+    "expected_lift": "sample string"
+  }
+}

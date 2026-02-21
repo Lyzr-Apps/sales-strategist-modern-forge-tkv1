@@ -1,0 +1,26 @@
+{
+  "agent_name": "Budget Allocation Agent",
+  "agent_id": "6999a5a0e13e4eb29dbddb90",
+  "description": "Analyzes cross-channel ROI and CAC, recommends budget reallocation across channels",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "channel": "string",
+    "roi_analysis": "string",
+    "cac_breakdown": "string",
+    "allocation_recommendations": "string",
+    "projected_impact": "string",
+    "recommendations": "string",
+    "risk_assessment": "string"
+  },
+  "example_response": {
+    "channel": "sample string",
+    "roi_analysis": "sample string",
+    "cac_breakdown": "sample string",
+    "allocation_recommendations": "sample string",
+    "projected_impact": "sample string",
+    "recommendations": "sample string",
+    "risk_assessment": "sample string"
+  }
+}

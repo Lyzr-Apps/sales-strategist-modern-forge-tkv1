@@ -1,0 +1,24 @@
+{
+  "agent_name": "Sentiment Analysis Agent",
+  "agent_id": "6999a5687516db2737c61f43",
+  "description": "Analyzes market sentiment, brand perception, and customer voice from social media, review platforms, and competitive mentions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_sentiment": "string",
+    "sentiment_breakdown": "string",
+    "key_themes": "string",
+    "competitive_perception": "string",
+    "risk_alerts": "string",
+    "recommendations": "string"
+  },
+  "example_response": {
+    "overall_sentiment": "sample string",
+    "sentiment_breakdown": "sample string",
+    "key_themes": "sample string",
+    "competitive_perception": "sample string",
+    "risk_alerts": "sample string",
+    "recommendations": "sample string"
+  }
+}

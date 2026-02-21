@@ -1,0 +1,28 @@
+{
+  "agent_name": "Predictive Forecasting Agent",
+  "agent_id": "6999a5e888f9f4bb6b8e225f",
+  "description": "Runs daily analysis across all data sources to generate trend forecasts, churn predictions, market shift alerts, and growth opportunity scores",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "forecast_date": "string",
+    "trend_forecasts": "string",
+    "churn_predictions": "string",
+    "market_alerts": "string",
+    "growth_opportunities": "string",
+    "anomalies_detected": "string",
+    "recommended_actions": "string",
+    "confidence_level": "string"
+  },
+  "example_response": {
+    "forecast_date": "sample string",
+    "trend_forecasts": "sample string",
+    "churn_predictions": "sample string",
+    "market_alerts": "sample string",
+    "growth_opportunities": "sample string",
+    "anomalies_detected": "sample string",
+    "recommended_actions": "sample string",
+    "confidence_level": "sample string"
+  }
+}

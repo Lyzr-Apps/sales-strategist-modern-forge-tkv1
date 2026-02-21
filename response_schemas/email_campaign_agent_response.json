@@ -1,0 +1,26 @@
+{
+  "agent_name": "Email Campaign Agent",
+  "agent_id": "6999a5a05cfd67e7e7f804de",
+  "description": "Analyzes email performance metrics, recommends subject line optimizations, send time optimization",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "channel": "string",
+    "subject_line_recommendations": "string",
+    "timing_optimization": "string",
+    "segmentation_changes": "string",
+    "workflow_improvements": "string",
+    "recommendations": "string",
+    "priority_order": "string"
+  },
+  "example_response": {
+    "channel": "sample string",
+    "subject_line_recommendations": "sample string",
+    "timing_optimization": "sample string",
+    "segmentation_changes": "sample string",
+    "workflow_improvements": "sample string",
+    "recommendations": "sample string",
+    "priority_order": "sample string"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "agent_name": "Studio Insights Coordinator",
+  "agent_id": "6999a5c28063d822f6fa9a1e",
+  "description": "Routes natural-language queries to appropriate intelligence sub-agents, aggregates multi-source findings into unified strategic insights",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "key_findings": "string",
+    "data_highlights": "string",
+    "strategic_implications": "string",
+    "recommended_actions": "string",
+    "data_sources_used": "string",
+    "confidence_level": "string"
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "key_findings": "sample string",
+    "data_highlights": "sample string",
+    "strategic_implications": "sample string",
+    "recommended_actions": "sample string",
+    "data_sources_used": "sample string",
+    "confidence_level": "sample string"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "agent_name": "Google Ads Optimizer Agent",
+  "agent_id": "6999a59f2654671e44099521",
+  "description": "Analyzes Google Ads performance, recommends bid adjustments, budget reallocation, audience targeting changes",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "channel": "string",
+    "recommendations": "string",
+    "impact_summary": "string",
+    "risk_assessment": "string",
+    "priority_order": "string",
+    "estimated_improvement": "string"
+  },
+  "example_response": {
+    "channel": "sample string",
+    "recommendations": "sample string",
+    "impact_summary": "sample string",
+    "risk_assessment": "sample string",
+    "priority_order": "sample string",
+    "estimated_improvement": "sample string"
+  }
+}

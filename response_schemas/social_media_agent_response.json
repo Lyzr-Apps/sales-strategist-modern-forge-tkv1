@@ -1,0 +1,26 @@
+{
+  "agent_name": "Social Media Agent",
+  "agent_id": "6999a5a088f9f4bb6b8e2225",
+  "description": "Analyzes social engagement patterns, recommends posting schedules, content themes, engagement strategies",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "channel": "string",
+    "posting_schedule": "string",
+    "content_themes": "string",
+    "engagement_strategies": "string",
+    "influencer_opportunities": "string",
+    "recommendations": "string",
+    "priority_order": "string"
+  },
+  "example_response": {
+    "channel": "sample string",
+    "posting_schedule": "sample string",
+    "content_themes": "sample string",
+    "engagement_strategies": "sample string",
+    "influencer_opportunities": "sample string",
+    "recommendations": "sample string",
+    "priority_order": "sample string"
+  }
+}

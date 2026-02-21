@@ -1,0 +1,26 @@
+{
+  "agent_name": "SEO & Content Agent",
+  "agent_id": "6999a59f011352491edebab1",
+  "description": "Monitors search rankings, identifies content gaps, recommends technical SEO fixes",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "channel": "string",
+    "technical_seo": "string",
+    "content_gaps": "string",
+    "content_updates": "string",
+    "new_topics": "string",
+    "recommendations": "string",
+    "priority_order": "string"
+  },
+  "example_response": {
+    "channel": "sample string",
+    "technical_seo": "sample string",
+    "content_gaps": "sample string",
+    "content_updates": "sample string",
+    "new_topics": "sample string",
+    "recommendations": "sample string",
+    "priority_order": "sample string"
+  }
+}

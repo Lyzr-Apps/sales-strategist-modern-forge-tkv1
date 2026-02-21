@@ -1,0 +1,24 @@
+{
+  "agent_name": "CRM & Data Warehouse Agent",
+  "agent_id": "6999a5687516db2737c61f41",
+  "description": "Queries Salesforce for sales pipeline, win/loss patterns, customer data and Snowflake for offline conversion, historical performance, and cohort analysis",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "data_source": "string",
+    "pipeline_metrics": "string",
+    "customer_insights": "string",
+    "cohort_analysis": "string",
+    "trends": "string",
+    "recommendations": "string"
+  },
+  "example_response": {
+    "data_source": "sample string",
+    "pipeline_metrics": "sample string",
+    "customer_insights": "sample string",
+    "cohort_analysis": "sample string",
+    "trends": "sample string",
+    "recommendations": "sample string"
+  }
+}

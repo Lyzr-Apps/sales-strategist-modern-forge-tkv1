@@ -1,0 +1,26 @@
+{
+  "agent_name": "Channel Optimization Coordinator",
+  "agent_id": "6999a5c388f9f4bb6b8e223e",
+  "description": "Orchestrates all 24/7 channel optimization sub-agents, aggregates recommendations into a prioritized approval queue with impact scores and risk assessments",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "optimization_cycle": "string",
+    "total_recommendations": "string",
+    "high_priority_count": "string",
+    "recommendations_by_channel": "string",
+    "priority_queue": "string",
+    "cross_channel_conflicts": "string",
+    "overall_health_score": "string"
+  },
+  "example_response": {
+    "optimization_cycle": "sample string",
+    "total_recommendations": "sample string",
+    "high_priority_count": "sample string",
+    "recommendations_by_channel": "sample string",
+    "priority_queue": "sample string",
+    "cross_channel_conflicts": "sample string",
+    "overall_health_score": "sample string"
+  }
+}

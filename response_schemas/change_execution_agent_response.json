@@ -1,0 +1,26 @@
+{
+  "agent_name": "Change Execution Agent",
+  "agent_id": "6999a5e888f9f4bb6b8e225d",
+  "description": "Takes approved optimization changes from the approval queue and applies them to respective marketing channels via their APIs",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "execution_batch_id": "string",
+    "total_changes": "string",
+    "successful": "string",
+    "failed": "string",
+    "execution_log": "string",
+    "verification_results": "string",
+    "manual_intervention_needed": "string"
+  },
+  "example_response": {
+    "execution_batch_id": "sample string",
+    "total_changes": "sample string",
+    "successful": "sample string",
+    "failed": "sample string",
+    "execution_log": "sample string",
+    "verification_results": "sample string",
+    "manual_intervention_needed": "sample string"
+  }
+}
